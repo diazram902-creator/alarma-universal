@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Alarma Verde</string>
+    <string name="notification_channel_alarm_name">Alarmas activas</string>
+    <string name="notification_channel_alarm_desc">Notificaciones prioritarias cuando suena una alarma</string>
+    <string name="alarm_ringing_title">Alarma sonando</string>
+    <string name="action_snooze">Posponer</string>
+    <string name="action_dismiss">Detener</string>
+</resources>

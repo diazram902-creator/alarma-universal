@@ -1,0 +1,6 @@
+{
+  "name": "Alarma Verde",
+  "description": "Aplicación de alarma profesional con tema verde y soporte para sonidos MP3 personalizados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
